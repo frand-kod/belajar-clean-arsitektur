@@ -1,0 +1,23 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+app_name_kamu
+
+# Test binary
+*.test
+
+# Output of go coverage tool
+*.out
+*.coverprofile
+
+# Dependency directories (Go Modules handle this now)
+# vendor/
+
+# Env files
+.env
+
+# IDE specific files
+.vscode/
+.idea/
